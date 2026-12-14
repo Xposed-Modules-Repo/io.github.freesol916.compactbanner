@@ -1,5 +1,16 @@
 # 全局简洁横幅（ColorOS 17）
 
+<p align="center">
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.compactbanner/releases/latest">
+    <img alt="Release" src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.freesol916.compactbanner?style=for-the-badge&labelColor=0d1117&color=00e5ff&logo=github&logoColor=white">
+  </a>
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.compactbanner/releases">
+    <img alt="Downloads" src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.freesol916.compactbanner/total?style=for-the-badge&labelColor=0d1117&color=39ff88&logo=android&logoColor=white">
+  </a>
+  <img alt="LSPosed" src="https://img.shields.io/badge/LSPosed-API%20102-a855f7?style=for-the-badge&labelColor=0d1117">
+  <img alt="Target" src="https://img.shields.io/badge/ColorOS%2017-ff5c8a?style=for-the-badge&labelColor=0d1117">
+</p>
+
 **简体中文** | [English](README.en.md)
 
 把 ColorOS 的「**全屏时**显示简洁横幅通知」变成**任何界面都生效**的 LSPosed 模块。
